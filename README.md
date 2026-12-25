@@ -3,7 +3,7 @@
 # Group Members
 -Product Manager: Wilfredo Rodriguez 
 -Scrum Master: Jacob Mcdaniel
--Frontend Dev: Valeriya Lunyakova
+-Frontend Dev: V. L.
 -Backend Dev: Christian Shaw
 
 # Configuration Management
