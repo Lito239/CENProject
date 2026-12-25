@@ -9,7 +9,7 @@ Product Manager: Wilfredo Rodriguez
 Scrum Master: Jacob Mcdaniel
 
 
-Frontend Developer: V. L.
+Frontend Developer: V.L.
 
 
 Backend Developer: Christian Shaw
